@@ -1,4 +1,4 @@
-# EQG
+# EQG                                           [![EQG tests](https://github.com/dcpracmatic-prog/Quantum_Guard--EQ-/actions/workflows/tests.yml/badge.svg)](https://github.com/dcpracmatic-prog/Quantum_Guard--EQ-/actions/workflows/tests.yml)
 
 **Una carga cuántica. Un layout físico elegido con datos del backend. Un score para entender el resultado.**
 
