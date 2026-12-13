@@ -1,15 +1,13 @@
-# EQG
+# EQG [![EQG tests](https://github.com/dcpracmatic-prog/Quantum_Guard--EQ-/actions/workflows/tests.yml/badge.svg)](https://github.com/dcpracmatic-prog/Quantum_Guard--EQ-/actions/workflows/tests.yml)
 
-Autor: Arturo Salvador Balderas Hernández
-ORCID: https://orcid.org/0009-0002-9090-8778
+Autor: Arturo Salvador Balderas Hernández<br>
+ORCID: https://orcid.org/0009-0002-9090-8778<br>
 Versión: 0.2.0
-
-                                          [![EQG tests](https://github.com/dcpracmatic-prog/Quantum_Guard--EQ-/actions/workflows/tests.yml/badge.svg)](https://github.com/dcpracmatic-prog/Quantum_Guard--EQ-/actions/workflows/tests.yml)
 
 **Una carga cuántica. Un layout físico elegido con datos del backend. Un score para entender el resultado.**
 
 <p align="center">
-  <img src="assets/eqg-flow.svg" alt="Ilustración del flujo de EQG: calibración, selección de layout, ejecución, score y validación opcional" width="100%">
+  <img src="assets/eqg-flow.svg" alt="EQG 0.2.0: flujo y evidencia QPU en ibm_kingston, layout malla 12 de 12 controles contra Qiskit nivel 3" width="100%">
 </p>
 
 <details>
