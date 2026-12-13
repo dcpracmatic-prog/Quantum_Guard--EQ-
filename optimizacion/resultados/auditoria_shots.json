@@ -1,0 +1,138 @@
+[
+  {
+    "backend": "fake_fez",
+    "variante": "v2_L1",
+    "shots": 200000,
+    "ar": 0.814285,
+    "se": 0.000325,
+    "cz": 28,
+    "depth": 96,
+    "layout_v2": [
+      4,
+      3,
+      16,
+      23,
+      24,
+      25,
+      37,
+      45
+    ]
+  },
+  {
+    "backend": "fake_fez",
+    "variante": "v2_L3",
+    "shots": 200000,
+    "ar": 0.812923,
+    "se": 0.000327,
+    "cz": 28,
+    "depth": 77,
+    "layout_v2": [
+      4,
+      3,
+      16,
+      23,
+      24,
+      25,
+      37,
+      45
+    ]
+  },
+  {
+    "backend": "fake_fez",
+    "variante": "qiskit_L1",
+    "shots": 200000,
+    "ar": 0.803373,
+    "se": 0.000338,
+    "cz": 28,
+    "depth": 96,
+    "layout_v2": null
+  },
+  {
+    "backend": "fake_fez",
+    "variante": "qiskit_L3",
+    "shots": 200000,
+    "ar": 0.821224,
+    "se": 0.000316,
+    "cz": 28,
+    "depth": 77,
+    "layout_v2": null
+  },
+  {
+    "backend": "fake_fez",
+    "variante": "ingenuo_L1",
+    "shots": 200000,
+    "ar": 0.803373,
+    "se": 0.000338,
+    "cz": 28,
+    "depth": 96,
+    "layout_v2": null
+  },
+  {
+    "backend": "fake_kingston",
+    "variante": "v2_L1",
+    "shots": 200000,
+    "ar": 0.813566,
+    "se": 0.000326,
+    "cz": 28,
+    "depth": 96,
+    "layout_v2": [
+      50,
+      49,
+      48,
+      47,
+      57,
+      67,
+      68,
+      69
+    ]
+  },
+  {
+    "backend": "fake_kingston",
+    "variante": "v2_L3",
+    "shots": 200000,
+    "ar": 0.81274,
+    "se": 0.000326,
+    "cz": 28,
+    "depth": 77,
+    "layout_v2": [
+      50,
+      49,
+      48,
+      47,
+      57,
+      67,
+      68,
+      69
+    ]
+  },
+  {
+    "backend": "fake_kingston",
+    "variante": "qiskit_L1",
+    "shots": 200000,
+    "ar": 0.786087,
+    "se": 0.000357,
+    "cz": 28,
+    "depth": 96,
+    "layout_v2": null
+  },
+  {
+    "backend": "fake_kingston",
+    "variante": "qiskit_L3",
+    "shots": 200000,
+    "ar": 0.822824,
+    "se": 0.000313,
+    "cz": 28,
+    "depth": 77,
+    "layout_v2": null
+  },
+  {
+    "backend": "fake_kingston",
+    "variante": "ingenuo_L1",
+    "shots": 200000,
+    "ar": 0.786087,
+    "se": 0.000357,
+    "cz": 28,
+    "depth": 96,
+    "layout_v2": null
+  }
+]

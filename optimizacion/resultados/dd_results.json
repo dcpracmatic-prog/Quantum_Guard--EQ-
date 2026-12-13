@@ -1,0 +1,26 @@
+[
+  {
+    "backend": "fake_fez",
+    "layout": "v2_cz10",
+    "ar_no_dd": 0.8205,
+    "ar_dd": 0.8138
+  },
+  {
+    "backend": "fake_fez",
+    "layout": "Qiskit",
+    "ar_no_dd": 0.8045,
+    "ar_dd": 0.7971
+  },
+  {
+    "backend": "fake_kingston",
+    "layout": "v2_cz10",
+    "ar_no_dd": 0.8161,
+    "ar_dd": 0.8101
+  },
+  {
+    "backend": "fake_kingston",
+    "layout": "Qiskit",
+    "ar_no_dd": 0.7849,
+    "ar_dd": 0.7854
+  }
+]

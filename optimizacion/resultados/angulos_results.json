@@ -1,0 +1,166 @@
+[
+  {
+    "backend": "fake_fez",
+    "N": 4,
+    "p": 1,
+    "layout": "v1_repo",
+    "phys": [
+      143,
+      136,
+      123,
+      124
+    ],
+    "ar": 0.7786,
+    "se": 0.0049
+  },
+  {
+    "backend": "fake_fez",
+    "N": 4,
+    "p": 1,
+    "layout": "v2_cz10",
+    "phys": [
+      143,
+      136,
+      123,
+      124
+    ],
+    "ar": 0.7796,
+    "se": 0.0049
+  },
+  {
+    "backend": "fake_fez",
+    "N": 4,
+    "p": 1,
+    "layout": "Qiskit",
+    "phys": null,
+    "ar": 0.7747,
+    "se": 0.005
+  },
+  {
+    "backend": "fake_fez",
+    "N": 8,
+    "p": 2,
+    "layout": "v1_repo",
+    "phys": [
+      4,
+      5,
+      6,
+      7,
+      17,
+      27,
+      28,
+      29
+    ],
+    "ar": 0.6481,
+    "se": 0.0038
+  },
+  {
+    "backend": "fake_fez",
+    "N": 8,
+    "p": 2,
+    "layout": "v2_cz10",
+    "phys": [
+      4,
+      3,
+      16,
+      23,
+      24,
+      25,
+      37,
+      45
+    ],
+    "ar": 0.8092,
+    "se": 0.0033
+  },
+  {
+    "backend": "fake_fez",
+    "N": 8,
+    "p": 2,
+    "layout": "Qiskit",
+    "phys": null,
+    "ar": 0.8032,
+    "se": 0.0033
+  },
+  {
+    "backend": "fake_kingston",
+    "N": 4,
+    "p": 1,
+    "layout": "v1_repo",
+    "phys": [
+      148,
+      149,
+      150,
+      151
+    ],
+    "ar": 0.7788,
+    "se": 0.005
+  },
+  {
+    "backend": "fake_kingston",
+    "N": 4,
+    "p": 1,
+    "layout": "v2_cz10",
+    "phys": [
+      148,
+      149,
+      150,
+      151
+    ],
+    "ar": 0.776,
+    "se": 0.0052
+  },
+  {
+    "backend": "fake_kingston",
+    "N": 4,
+    "p": 1,
+    "layout": "Qiskit",
+    "phys": null,
+    "ar": 0.7256,
+    "se": 0.0059
+  },
+  {
+    "backend": "fake_kingston",
+    "N": 8,
+    "p": 2,
+    "layout": "v1_repo",
+    "phys": [
+      50,
+      49,
+      38,
+      29,
+      28,
+      27,
+      26,
+      25
+    ],
+    "ar": 0.8117,
+    "se": 0.0032
+  },
+  {
+    "backend": "fake_kingston",
+    "N": 8,
+    "p": 2,
+    "layout": "v2_cz10",
+    "phys": [
+      50,
+      49,
+      48,
+      47,
+      57,
+      67,
+      68,
+      69
+    ],
+    "ar": 0.8148,
+    "se": 0.0032
+  },
+  {
+    "backend": "fake_kingston",
+    "N": 8,
+    "p": 2,
+    "layout": "Qiskit",
+    "phys": null,
+    "ar": 0.7823,
+    "se": 0.0036
+  }
+]

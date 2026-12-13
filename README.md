@@ -59,3 +59,13 @@ La selección es heurística y depende de la topología, la calibración disponi
 ## Licencia
 
 Elastic License 2.0. Consulta `LICENSE`.
+
+## Optimización (Fricción Total)
+
+Trabajo de optimización de layout medido en CPU con backends falsos,
+en [`optimizacion/`](optimizacion/README.md): fricción v2 (incluye el
+error CZ de cada arista, que la v1 no miraba) + búsqueda exhaustiva
+de caminos. En N=8 y N=12, con 200,000 shots por celda, empata o gana
+por poco a Qiskit `optimization_level=3` en FakeFez y FakeKingston
+(ventaja chica, no hardware, no PASS). Informe completo y resultados
+en `optimizacion/INFORME.md` y `optimizacion/resultados/`.

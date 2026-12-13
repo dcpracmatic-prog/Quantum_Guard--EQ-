@@ -1,0 +1,134 @@
+[
+  {
+    "backend": "fake_fez",
+    "variante": "exhaustivo_L1",
+    "shots": 200000,
+    "ar": 0.822106,
+    "se": 0.000315,
+    "cz": 28,
+    "depth": 96,
+    "layout": [
+      126,
+      125,
+      124,
+      123,
+      136,
+      143,
+      142,
+      141
+    ],
+    "costo_v2": 0.5855,
+    "caminos_evaluados": 11,
+    "t_busqueda_s": 0.03
+  },
+  {
+    "backend": "fake_fez",
+    "variante": "exhaustivo_L3",
+    "shots": 200000,
+    "ar": 0.821168,
+    "se": 0.000316,
+    "cz": 28,
+    "depth": 77,
+    "layout": [
+      126,
+      125,
+      124,
+      123,
+      136,
+      143,
+      142,
+      141
+    ],
+    "costo_v2": 0.5855,
+    "caminos_evaluados": 11,
+    "t_busqueda_s": 0.03
+  },
+  {
+    "backend": "fake_fez",
+    "variante": "exhaustivo_rev_L1",
+    "shots": 200000,
+    "ar": 0.822288,
+    "se": 0.000315,
+    "cz": 28,
+    "depth": 96,
+    "layout": [
+      141,
+      142,
+      143,
+      136,
+      123,
+      124,
+      125,
+      126
+    ],
+    "costo_v2": 0.5855,
+    "caminos_evaluados": 11,
+    "t_busqueda_s": 0.03
+  },
+  {
+    "backend": "fake_kingston",
+    "variante": "exhaustivo_L1",
+    "shots": 200000,
+    "ar": 0.823651,
+    "se": 0.000312,
+    "cz": 28,
+    "depth": 96,
+    "layout": [
+      88,
+      89,
+      90,
+      91,
+      98,
+      111,
+      110,
+      109
+    ],
+    "costo_v2": 0.6713,
+    "caminos_evaluados": 7,
+    "t_busqueda_s": 0.05
+  },
+  {
+    "backend": "fake_kingston",
+    "variante": "exhaustivo_L3",
+    "shots": 200000,
+    "ar": 0.822746,
+    "se": 0.000313,
+    "cz": 28,
+    "depth": 77,
+    "layout": [
+      88,
+      89,
+      90,
+      91,
+      98,
+      111,
+      110,
+      109
+    ],
+    "costo_v2": 0.6713,
+    "caminos_evaluados": 7,
+    "t_busqueda_s": 0.05
+  },
+  {
+    "backend": "fake_kingston",
+    "variante": "exhaustivo_rev_L1",
+    "shots": 200000,
+    "ar": 0.823387,
+    "se": 0.000313,
+    "cz": 28,
+    "depth": 96,
+    "layout": [
+      109,
+      110,
+      111,
+      98,
+      91,
+      90,
+      89,
+      88
+    ],
+    "costo_v2": 0.6713,
+    "caminos_evaluados": 7,
+    "t_busqueda_s": 0.05
+  }
+]

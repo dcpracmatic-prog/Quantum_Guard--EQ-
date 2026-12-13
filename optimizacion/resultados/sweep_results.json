@@ -1,0 +1,482 @@
+[
+  {
+    "backend": "ibm_fez",
+    "variant": "v2_cz1",
+    "N": 4,
+    "p": 1,
+    "seed": 1,
+    "layout": [
+      143,
+      136,
+      123,
+      124
+    ],
+    "ar": 0.7759,
+    "se": 0.0053,
+    "qiskit_ar": 0.7604,
+    "delta_seed": 0.0155,
+    "depth": 36
+  },
+  {
+    "backend": "ibm_fez",
+    "variant": "v2_cz1",
+    "N": 4,
+    "p": 1,
+    "seed": 2,
+    "layout": [
+      143,
+      136,
+      123,
+      124
+    ],
+    "ar": 0.7264,
+    "se": 0.0053,
+    "qiskit_ar": 0.7233,
+    "delta_seed": 0.0031,
+    "depth": 36
+  },
+  {
+    "backend": "ibm_fez",
+    "variant": "v2_cz1",
+    "N": 4,
+    "p": 1,
+    "seed": 3,
+    "layout": [
+      143,
+      136,
+      123,
+      124
+    ],
+    "ar": 0.689,
+    "se": 0.0056,
+    "qiskit_ar": 0.6774,
+    "delta_seed": 0.0116,
+    "depth": 36
+  },
+  {
+    "backend": "ibm_fez",
+    "variant": "v2_cz1",
+    "N": 8,
+    "p": 2,
+    "seed": 1,
+    "layout": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "ar": 0.5142,
+    "se": 0.0037,
+    "qiskit_ar": 0.5195,
+    "delta_seed": -0.0053,
+    "depth": 96
+  },
+  {
+    "backend": "ibm_fez",
+    "variant": "v2_cz1",
+    "N": 8,
+    "p": 2,
+    "seed": 2,
+    "layout": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "ar": 0.7663,
+    "se": 0.0037,
+    "qiskit_ar": 0.763,
+    "delta_seed": 0.0033,
+    "depth": 96
+  },
+  {
+    "backend": "ibm_fez",
+    "variant": "v2_cz1",
+    "N": 8,
+    "p": 2,
+    "seed": 3,
+    "layout": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "ar": 0.7545,
+    "se": 0.0039,
+    "qiskit_ar": 0.7567,
+    "delta_seed": -0.0022,
+    "depth": 96
+  },
+  {
+    "backend": "ibm_fez",
+    "variant": "v2_cz10",
+    "N": 4,
+    "p": 1,
+    "seed": 1,
+    "layout": [
+      143,
+      136,
+      123,
+      124
+    ],
+    "ar": 0.7682,
+    "se": 0.0056,
+    "qiskit_ar": 0.7604,
+    "delta_seed": 0.0078,
+    "depth": 36
+  },
+  {
+    "backend": "ibm_fez",
+    "variant": "v2_cz10",
+    "N": 4,
+    "p": 1,
+    "seed": 2,
+    "layout": [
+      143,
+      136,
+      123,
+      124
+    ],
+    "ar": 0.7249,
+    "se": 0.0051,
+    "qiskit_ar": 0.7233,
+    "delta_seed": 0.0016,
+    "depth": 36
+  },
+  {
+    "backend": "ibm_fez",
+    "variant": "v2_cz10",
+    "N": 4,
+    "p": 1,
+    "seed": 3,
+    "layout": [
+      143,
+      136,
+      123,
+      124
+    ],
+    "ar": 0.695,
+    "se": 0.0055,
+    "qiskit_ar": 0.6774,
+    "delta_seed": 0.0176,
+    "depth": 36
+  },
+  {
+    "backend": "ibm_fez",
+    "variant": "v2_cz10",
+    "N": 8,
+    "p": 2,
+    "seed": 1,
+    "layout": [
+      4,
+      3,
+      16,
+      23,
+      24,
+      25,
+      37,
+      45
+    ],
+    "ar": 0.5093,
+    "se": 0.0037,
+    "qiskit_ar": 0.5195,
+    "delta_seed": -0.0102,
+    "depth": 96
+  },
+  {
+    "backend": "ibm_fez",
+    "variant": "v2_cz10",
+    "N": 8,
+    "p": 2,
+    "seed": 2,
+    "layout": [
+      4,
+      3,
+      16,
+      23,
+      24,
+      25,
+      37,
+      45
+    ],
+    "ar": 0.7686,
+    "se": 0.0037,
+    "qiskit_ar": 0.763,
+    "delta_seed": 0.0056,
+    "depth": 96
+  },
+  {
+    "backend": "ibm_fez",
+    "variant": "v2_cz10",
+    "N": 8,
+    "p": 2,
+    "seed": 3,
+    "layout": [
+      4,
+      3,
+      16,
+      23,
+      24,
+      25,
+      37,
+      45
+    ],
+    "ar": 0.7609,
+    "se": 0.0038,
+    "qiskit_ar": 0.7567,
+    "delta_seed": 0.0042,
+    "depth": 96
+  },
+  {
+    "backend": "ibm_kingston",
+    "variant": "v2_cz1",
+    "N": 4,
+    "p": 1,
+    "seed": 1,
+    "layout": [
+      148,
+      149,
+      150,
+      151
+    ],
+    "ar": 0.7726,
+    "se": 0.0056,
+    "qiskit_ar": 0.7065,
+    "delta_seed": 0.0661,
+    "depth": 36
+  },
+  {
+    "backend": "ibm_kingston",
+    "variant": "v2_cz1",
+    "N": 4,
+    "p": 1,
+    "seed": 2,
+    "layout": [
+      148,
+      149,
+      150,
+      151
+    ],
+    "ar": 0.7336,
+    "se": 0.0051,
+    "qiskit_ar": 0.6815,
+    "delta_seed": 0.0521,
+    "depth": 36
+  },
+  {
+    "backend": "ibm_kingston",
+    "variant": "v2_cz1",
+    "N": 4,
+    "p": 1,
+    "seed": 3,
+    "layout": [
+      148,
+      149,
+      150,
+      151
+    ],
+    "ar": 0.6846,
+    "se": 0.0056,
+    "qiskit_ar": 0.6504,
+    "delta_seed": 0.0342,
+    "depth": 36
+  },
+  {
+    "backend": "ibm_kingston",
+    "variant": "v2_cz1",
+    "N": 8,
+    "p": 2,
+    "seed": 1,
+    "layout": [
+      50,
+      49,
+      38,
+      29,
+      28,
+      27,
+      26,
+      25
+    ],
+    "ar": 0.5125,
+    "se": 0.0037,
+    "qiskit_ar": 0.5,
+    "delta_seed": 0.0125,
+    "depth": 96
+  },
+  {
+    "backend": "ibm_kingston",
+    "variant": "v2_cz1",
+    "N": 8,
+    "p": 2,
+    "seed": 2,
+    "layout": [
+      50,
+      49,
+      38,
+      29,
+      28,
+      27,
+      26,
+      25
+    ],
+    "ar": 0.7591,
+    "se": 0.0037,
+    "qiskit_ar": 0.7335,
+    "delta_seed": 0.0255,
+    "depth": 96
+  },
+  {
+    "backend": "ibm_kingston",
+    "variant": "v2_cz1",
+    "N": 8,
+    "p": 2,
+    "seed": 3,
+    "layout": [
+      50,
+      49,
+      38,
+      29,
+      28,
+      27,
+      26,
+      25
+    ],
+    "ar": 0.7512,
+    "se": 0.004,
+    "qiskit_ar": 0.7354,
+    "delta_seed": 0.0158,
+    "depth": 96
+  },
+  {
+    "backend": "ibm_kingston",
+    "variant": "v2_cz10",
+    "N": 4,
+    "p": 1,
+    "seed": 1,
+    "layout": [
+      148,
+      149,
+      150,
+      151
+    ],
+    "ar": 0.7697,
+    "se": 0.0056,
+    "qiskit_ar": 0.7065,
+    "delta_seed": 0.0632,
+    "depth": 36
+  },
+  {
+    "backend": "ibm_kingston",
+    "variant": "v2_cz10",
+    "N": 4,
+    "p": 1,
+    "seed": 2,
+    "layout": [
+      148,
+      149,
+      150,
+      151
+    ],
+    "ar": 0.7248,
+    "se": 0.0053,
+    "qiskit_ar": 0.6815,
+    "delta_seed": 0.0433,
+    "depth": 36
+  },
+  {
+    "backend": "ibm_kingston",
+    "variant": "v2_cz10",
+    "N": 4,
+    "p": 1,
+    "seed": 3,
+    "layout": [
+      148,
+      149,
+      150,
+      151
+    ],
+    "ar": 0.6836,
+    "se": 0.0056,
+    "qiskit_ar": 0.6504,
+    "delta_seed": 0.0332,
+    "depth": 36
+  },
+  {
+    "backend": "ibm_kingston",
+    "variant": "v2_cz10",
+    "N": 8,
+    "p": 2,
+    "seed": 1,
+    "layout": [
+      50,
+      49,
+      48,
+      47,
+      57,
+      67,
+      68,
+      69
+    ],
+    "ar": 0.5179,
+    "se": 0.0036,
+    "qiskit_ar": 0.5,
+    "delta_seed": 0.0179,
+    "depth": 96
+  },
+  {
+    "backend": "ibm_kingston",
+    "variant": "v2_cz10",
+    "N": 8,
+    "p": 2,
+    "seed": 2,
+    "layout": [
+      50,
+      49,
+      48,
+      47,
+      57,
+      67,
+      68,
+      69
+    ],
+    "ar": 0.7719,
+    "se": 0.0037,
+    "qiskit_ar": 0.7335,
+    "delta_seed": 0.0384,
+    "depth": 96
+  },
+  {
+    "backend": "ibm_kingston",
+    "variant": "v2_cz10",
+    "N": 8,
+    "p": 2,
+    "seed": 3,
+    "layout": [
+      50,
+      49,
+      48,
+      47,
+      57,
+      67,
+      68,
+      69
+    ],
+    "ar": 0.7539,
+    "se": 0.0039,
+    "qiskit_ar": 0.7354,
+    "delta_seed": 0.0185,
+    "depth": 96
+  }
+]

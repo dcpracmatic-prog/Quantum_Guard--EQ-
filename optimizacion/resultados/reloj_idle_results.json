@@ -1,0 +1,74 @@
+[
+  {
+    "t2": "T2_alto_200us",
+    "idle_us": 10,
+    "reloj": false,
+    "P1": 0.002
+  },
+  {
+    "t2": "T2_alto_200us",
+    "idle_us": 10,
+    "reloj": true,
+    "P1": 0.0054
+  },
+  {
+    "t2": "T2_alto_200us",
+    "idle_us": 50,
+    "reloj": false,
+    "P1": 0.0044
+  },
+  {
+    "t2": "T2_alto_200us",
+    "idle_us": 50,
+    "reloj": true,
+    "P1": 0.0264
+  },
+  {
+    "t2": "T2_alto_200us",
+    "idle_us": 100,
+    "reloj": false,
+    "P1": 0.002
+  },
+  {
+    "t2": "T2_alto_200us",
+    "idle_us": 100,
+    "reloj": true,
+    "P1": 0.0459
+  },
+  {
+    "t2": "T2_bajo_15us",
+    "idle_us": 10,
+    "reloj": false,
+    "P1": 0.0371
+  },
+  {
+    "t2": "T2_bajo_15us",
+    "idle_us": 10,
+    "reloj": true,
+    "P1": 0.0669
+  },
+  {
+    "t2": "T2_bajo_15us",
+    "idle_us": 50,
+    "reloj": false,
+    "P1": 0.0293
+  },
+  {
+    "t2": "T2_bajo_15us",
+    "idle_us": 50,
+    "reloj": true,
+    "P1": 0.2363
+  },
+  {
+    "t2": "T2_bajo_15us",
+    "idle_us": 100,
+    "reloj": false,
+    "P1": 0.0288
+  },
+  {
+    "t2": "T2_bajo_15us",
+    "idle_us": 100,
+    "reloj": true,
+    "P1": 0.3525
+  }
+]
