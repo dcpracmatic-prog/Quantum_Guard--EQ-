@@ -1,4 +1,10 @@
-# EQG                                           [![EQG tests](https://github.com/dcpracmatic-prog/Quantum_Guard--EQ-/actions/workflows/tests.yml/badge.svg)](https://github.com/dcpracmatic-prog/Quantum_Guard--EQ-/actions/workflows/tests.yml)
+# EQG
+
+Autor: Arturo Salvador Balderas Hernández
+ORCID: https://orcid.org/0009-0002-9090-8778
+Versión: 0.2.0
+
+                                          [![EQG tests](https://github.com/dcpracmatic-prog/Quantum_Guard--EQ-/actions/workflows/tests.yml/badge.svg)](https://github.com/dcpracmatic-prog/Quantum_Guard--EQ-/actions/workflows/tests.yml)
 
 **Una carga cuántica. Un layout físico elegido con datos del backend. Un score para entender el resultado.**
 
@@ -27,6 +33,8 @@ La validación es opcional: compara el layout seleccionado con un layout de refe
 ## Instalar
 
 ```bash
+pip install git+https://github.com/dcpracmatic-prog/Quantum_Guard--EQ-.git
+# o, desde un clon local:
 pip install .
 ```
 
@@ -62,31 +70,42 @@ Elastic License 2.0. Consulta `LICENSE`.
 
 ## Optimización (Fricción Total)
 
-Trabajo de optimización de layout medido en CPU con backends falsos,
-en [`optimizacion/`](optimizacion/README.md): fricción v2 (incluye el
+Trabajo de optimización de layout medido en CPU con backends falsos.
+El código vive en el paquete instalable, `eqg.friccion_total`
+(fricción, camino exhaustivo, malla, ángulos, reloj); el informe y
+los resultados están en [`optimizacion/`](optimizacion/README.md):
+fricción v2 (incluye el
 error CZ de cada arista, que la v1 no miraba) + búsqueda exhaustiva
 de caminos. En N=8 y N=12, con 200,000 shots por celda, empata o gana
 por poco a Qiskit `optimization_level=3` en FakeFez y FakeKingston
 (ventaja chica, no hardware, no PASS). Informe completo y resultados
 en `optimizacion/INFORME.md` y `optimizacion/resultados/`.
 
-En QPU real (ibm_kingston, 2026-12-13, circuito generico de 16 qubits en malla
-2x4, 4096 shots), el layout tipo malla de `optimizacion/` ganó contra
-Qiskit `optimization_level=3` en los 4 controles, en dos jobs
-independientes (`dcffg1t97ukc738tqff0` y `dcffhnlorb1c738v5ec0`), con
-337-338 CZ contra 345-358. El layout camino perdió en los dos jobs
+En QPU real (ibm_kingston, 2026-12-13, circuito genérico de 16 qubits
+en malla 2x4, 4096 shots), el layout tipo malla ganó contra Qiskit
+`optimization_level=3` en **12 de 12 controles, en tres jobs
+independientes** (`dcffg1t97ukc738tqff0`, `dcffhnlorb1c738v5ec0` y
+`dcfg060m0k8s738nousg`), con 337-338 CZ contra 345-358 y error
+relativo contra el ideal de 0.289 contra 0.337 de Qiskit en la
+batería completa. El layout camino perdió 0 de 8 en los dos jobs
 anteriores: la forma del layout tiene que ser la forma del circuito.
+Resumen en `optimizacion/resultados/qpu/malla_qpu_resumen.json`.
 
 ## Uso rápido: layout tipo malla
 
 ```python
 from eqg.friccion_total import MeshLayoutSearch, mesh_circuit_edges
 
+from qiskit import transpile
+
 search = MeshLayoutSearch(backend.properties(),
                           backend.coupling_map.get_edges(),
                           n_qubits=backend.num_qubits, hop_w=1.0)
 edges = mesh_circuit_edges(steps=2)  # aristas de tu circuito, con peso
-layout, costo = search.anneal(edges, layout_inicial, iterations=150000)
+# Punto de partida: el layout que elige Qiskit nivel 3
+inicial = transpile(circuito, backend, optimization_level=3,
+                    seed_transpiler=42).layout.initial_layout.get_physical_bits()
+layout, costo = search.anneal(edges, inicial, iterations=150000)
 ```
 
 Para circuitos en camino, `eqg.friccion_total.select_layout_exhaustive`
@@ -95,3 +114,12 @@ busca todos los caminos simples con poda por costo de fricción.
 Los módulos `eqg.security` y `eqg.privacy` son opcionales y no forman
 parte del flujo por defecto de `run`: se importan explícitamente si se
 quieren usar.
+
+## Pruebas
+
+34 pruebas automáticas, incluidas pruebas genéricas de fricción,
+camino exhaustivo y layout malla con grafos sintéticos:
+
+```bash
+python -m pytest
+```
