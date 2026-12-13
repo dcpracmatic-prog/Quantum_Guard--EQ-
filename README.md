@@ -69,3 +69,10 @@ de caminos. En N=8 y N=12, con 200,000 shots por celda, empata o gana
 por poco a Qiskit `optimization_level=3` en FakeFez y FakeKingston
 (ventaja chica, no hardware, no PASS). Informe completo y resultados
 en `optimizacion/INFORME.md` y `optimizacion/resultados/`.
+
+En QPU real (ibm_kingston, 2026-12-13, circuito ORIGEN 16Q en malla
+2x4, 4096 shots), el layout tipo malla de `optimizacion/` ganó contra
+Qiskit `optimization_level=3` en los 4 controles, en dos jobs
+independientes (`dcffg1t97ukc738tqff0` y `dcffhnlorb1c738v5ec0`), con
+337-338 CZ contra 345-358. El layout camino perdió en los dos jobs
+anteriores: la forma del layout tiene que ser la forma del circuito.

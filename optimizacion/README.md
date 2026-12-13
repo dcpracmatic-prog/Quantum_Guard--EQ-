@@ -22,6 +22,10 @@ gastar QPU.
 - `friccion_total/reloj.py` / `reloj_exact.py` — reloj ciego: secuencia
   periódica fija (XX/XY4) sin medir el circuito. Paga cuando el
   desajuste coherente domina y T2 es largo; no ayuda en QAOA denso.
+- `friccion_total/malla.py` — layout tipo malla: recocido simulado
+  sobre la asignación lógico→físico, minimizando la fricción de las
+  aristas del circuito más penalización por salto de ruteo. Para
+  circuitos con forma de malla, donde el layout camino pierde.
 - `friccion_total/qualtran_adapt.py` — costos Qualtran (T-count,
   qubits, call graph) y carga de cadena de Toffolis, estilo VQCC.
 - `INFORME.md` — informe completo con todas las mediciones.
@@ -57,3 +61,23 @@ layout, costo, evaluados = select_layout_exhaustive(
 )
 print(layout, costo)
 ```
+
+## Evidencia en QPU real (ibm_kingston, 2026-12-13)
+
+Circuito ORIGEN 16Q, malla 2x4, 4 controles, 4096 shots, comparación
+dentro del mismo lote contra Qiskit `optimization_level=3`:
+
+- Layout camino EQG L1 (job `dcff54t97ukc738tq3ag`): pierde en los 4
+  controles, 446-467 CZ contra 345-369 de Qiskit.
+- Layout camino EQG L3 (job `dcff747amn1s73asr30g`): pierde en los 4,
+  420-439 CZ contra 357-366. El problema es la forma, no el nivel.
+- Layout malla EQG L3 (job `dcffg1t97ukc738tqff0`): **gana en los 4**,
+  337 CZ contra 345-358. zz_bat A -0.1869 vs -0.1699 (ideal -0.2660),
+  B -0.1869 vs -0.1492, C -0.1870 vs -0.1687, D +0.2001 vs +0.1837.
+- Confirmación, job independiente `dcffhnlorb1c738v5ec0`: **gana otra
+  vez en los 4**, 338 CZ. A -0.1869 vs -0.1768, B -0.1833 vs -0.1425,
+  C -0.1887 vs -0.1805, D +0.1835 vs +0.1813.
+
+Dos jobs, 8 de 8 controles. La malla usa el mismo conjunto de qubits
+que Qiskit, con mejor asignación lógica guiada por fricción.
+Reportes y counts en `resultados/qpu/`, detalle en `INFORME.md` sec. 14.

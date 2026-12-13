@@ -204,3 +204,62 @@ sigue igual o mejor que L3 sobre el mismo layout. Con N=8 y N=12 en el
 mismo sentido, el modulo (friccion v2 + busqueda exhaustiva) queda
 listo para proponer al repo EQG, sin subir nada sin orden de Arturo.
 No es hardware y no es PASS.
+
+## 14. QPU real y layout tipo malla (2026-12-13)
+
+Prueba ORIGEN-QPU 16Q (malla 2x4, 4 controles, 4096 shots) re-ejecutada
+en Kaggle con EQG, ibm_kingston, token del secreto IBM_TOKEN:
+
+- Job dcff54t97ukc738tq3ag, EQG camino L1 vs Qiskit L3: EQG pierde en
+  los 4 controles (zz_bat A -0.123 vs -0.158, ideal -0.266; D +0.152 vs
+  +0.192, ideal +0.252). EQG 446-467 CZ, Qiskit 345-369 CZ.
+- Job dcff747amn1s73asr30g, EQG camino L3 vs Qiskit L3: EQG pierde en
+  los 4 (A -0.106 vs -0.161; D +0.169 vs +0.172, casi empate). L3 baja
+  EQG a 420-439 CZ, Qiskit sigue en 357-366 CZ.
+- Causa: el layout camino elige qubits buenos (costo 1.3058, CZ max
+  0.0067) pero el circuito es malla, no camino; el ruteo paga ~70-100
+  CZ extra. Qiskit reproduce entre jobs con deriva ~0.05 en C.
+
+Layout tipo malla en CPU (`malla.py`, recocido simulado sobre la
+asignacion logico->fisico, objetivo = friccion de las aristas del
+circuito + penalizacion por salto de ruteo):
+
+- Objetivo v1 (qubit_w=1, hop=0.03): el termino de lectura dominaba y
+  objetivo menor no daba menos CZ. Descartado por medicion.
+- Objetivo v2 (qubit_w=0.1, hop_w=0.3, mejor de 15 candidatos por CZ
+  transpilado con semilla fija): FakeKingston malla CZ min 347, media
+  353.2, contra Qiskit L3 min 345, media 354.5, y camino min 403,
+  media 415.8. Empate con Qiskit, gana claro al camino. El layout
+  malla de Kingston usa el mismo conjunto de 16 qubits que Qiskit,
+  con mejor asignacion logica. FakeFez malla min 360, media 363.0,
+  contra Qiskit min 345, media 354.5, y camino min 555, media 566.0.
+- Siguiente: simulacion Aer con ruido Fake y, si empata o gana ahi,
+  prueba en QPU con autorizacion de Arturo. No es hardware todavia.
+
+### 14.1 Malla en QPU real (2026-12-13, job dcffg1t97ukc738tqff0)
+
+Notebook Kaggle v12, ibm_kingston, 4096 shots, 8 pubs, malla calculada
+con calibracion real (12 candidatos, elegido por CZ transpilado):
+layout [39,33,53,54,51,52,50,49,55,59,74,75,72,73,58,71], hop_w=1.0,
+desde el layout Qiskit. CZ 337 depth 251 contra Qiskit L3 CZ 345-358
+depth 270-325. Es el mismo conjunto de 16 qubits que Qiskit, con mejor
+asignacion logica por friccion; los arranques aleatorios dieron CZ
+389-485, mucho peores.
+
+zz_bat en QPU, mismo lote, malla gana en los 4 controles:
+A -0.1869 vs Qiskit -0.1699 (ideal -0.2660), B -0.1869 vs -0.1492
+(ideal -0.2614), C -0.1870 vs -0.1687 (ideal -0.2574),
+D +0.2001 vs +0.1837 (ideal +0.2524). Error contra ideal reducido
+18-34% segun control. Contra el camino L3 anterior: A -0.1057 ->
+-0.1869. Primera victoria EQG medida en hardware, en este circuito.
+
+### 14.2 Confirmacion malla en QPU (2026-12-13, job dcffhnlorb1c738v5ec0)
+
+Notebook Kaggle v13, mismo protocolo, malla recalculada con la
+calibracion del momento: layout [54,33,53,39,52,50,51,49,55,59,75,74,
+72,73,58,71], mismo conjunto de qubits, hop_w=3.0, CZ 338 contra
+Qiskit 345-358. Malla gana otra vez en los 4 controles, mismo lote:
+A -0.1869 vs -0.1768, B -0.1833 vs -0.1425, C -0.1887 vs -0.1805,
+D +0.1835 vs +0.1813. Dos jobs independientes, 8 de 8 controles.
+Margenes zz_bat hacia el ideal: A +0.017/+0.010, B +0.038/+0.041,
+C +0.018/+0.008, D +0.016/+0.002.
