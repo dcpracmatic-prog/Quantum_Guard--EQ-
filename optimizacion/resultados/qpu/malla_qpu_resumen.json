@@ -1,0 +1,108 @@
+{
+  "descripcion": "Circuito generico de 16 qubits en malla 2x4, 4 variantes, 4096 shots, ibm_kingston. Comparacion dentro del mismo lote contra Qiskit optimization_level=3. Metrica: correlacion ZZ media entre celdas vecinas (zz_bat) contra el ideal exacto.",
+  "autor": "Arturo Salvador Balderas Hernández",
+  "orcid": "0009-0002-9090-8778",
+  "corridas": [
+    {
+      "layout": "camino L1",
+      "job_id": "dcff54t97ukc738tq3ag",
+      "cz": "446-467",
+      "zz_bat_eqg": [
+        -0.1227,
+        -0.1194,
+        -0.0851,
+        0.1515
+      ],
+      "zz_bat_qiskit": [
+        -0.1577,
+        -0.1632,
+        -0.1674,
+        0.1923
+      ],
+      "gana_eqg": "0/4"
+    },
+    {
+      "layout": "camino L3",
+      "job_id": "dcff747amn1s73asr30g",
+      "cz": "420-439",
+      "zz_bat_eqg": [
+        -0.1057,
+        -0.1172,
+        -0.0903,
+        0.1692
+      ],
+      "zz_bat_qiskit": [
+        -0.1614,
+        -0.1498,
+        -0.1119,
+        0.1723
+      ],
+      "gana_eqg": "0/4"
+    },
+    {
+      "layout": "malla L3",
+      "job_id": "dcffg1t97ukc738tqff0",
+      "cz": 337,
+      "zz_bat_eqg": [
+        -0.1869,
+        -0.1869,
+        -0.187,
+        0.2001
+      ],
+      "zz_bat_qiskit": [
+        -0.1699,
+        -0.1492,
+        -0.1687,
+        0.1837
+      ],
+      "gana_eqg": "4/4"
+    },
+    {
+      "layout": "malla L3 confirmacion",
+      "job_id": "dcffhnlorb1c738v5ec0",
+      "cz": 338,
+      "zz_bat_eqg": [
+        -0.1869,
+        -0.1833,
+        -0.1887,
+        0.1835
+      ],
+      "zz_bat_qiskit": [
+        -0.1768,
+        -0.1425,
+        -0.1805,
+        0.1813
+      ],
+      "gana_eqg": "4/4"
+    },
+    {
+      "layout": "malla L3 bateria completa",
+      "job_id": "dcfg060m0k8s738nousg",
+      "cz": 337,
+      "zz_bat_eqg": [
+        -0.1893,
+        -0.1788,
+        -0.1903,
+        0.1818
+      ],
+      "zz_bat_qiskit": [
+        -0.1763,
+        -0.1554,
+        -0.1767,
+        0.1722
+      ],
+      "gana_eqg": "4/4",
+      "error_relativo_zz_bat": {
+        "eqg_malla": 0.289,
+        "qiskit": 0.337
+      }
+    }
+  ],
+  "zz_bat_ideal": [
+    -0.266,
+    -0.2614,
+    -0.2574,
+    0.2524
+  ],
+  "lectura": "La forma del layout tiene que ser la forma del circuito: camino pierde 0/8, malla gana 12/12 controles en tres jobs independientes."
+}

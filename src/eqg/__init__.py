@@ -2,4 +2,4 @@
 from .core import run, score, select_layout, validate
 
 __all__ = ["select_layout", "run", "validate", "score"]
-__version__ = "0.1.0"
+__version__ = "0.2.0"

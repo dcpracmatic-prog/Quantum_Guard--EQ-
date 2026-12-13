@@ -64,7 +64,7 @@ print(layout, costo)
 
 ## Evidencia en QPU real (ibm_kingston, 2026-12-13)
 
-Circuito ORIGEN 16Q, malla 2x4, 4 controles, 4096 shots, comparación
+Circuito generico de 16 qubits, malla 2x4, 4 controles, 4096 shots, comparación
 dentro del mismo lote contra Qiskit `optimization_level=3`:
 
 - Layout camino EQG L1 (job `dcff54t97ukc738tq3ag`): pierde en los 4
@@ -80,4 +80,4 @@ dentro del mismo lote contra Qiskit `optimization_level=3`:
 
 Dos jobs, 8 de 8 controles. La malla usa el mismo conjunto de qubits
 que Qiskit, con mejor asignación lógica guiada por fricción.
-Reportes y counts en `resultados/qpu/`, detalle en `INFORME.md` sec. 14.
+Resumen generico en `resultados/qpu/malla_qpu_resumen.json`, detalle en `INFORME.md` sec. 14.

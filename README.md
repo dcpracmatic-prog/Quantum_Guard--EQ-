@@ -70,9 +70,28 @@ por poco a Qiskit `optimization_level=3` en FakeFez y FakeKingston
 (ventaja chica, no hardware, no PASS). Informe completo y resultados
 en `optimizacion/INFORME.md` y `optimizacion/resultados/`.
 
-En QPU real (ibm_kingston, 2026-12-13, circuito ORIGEN 16Q en malla
+En QPU real (ibm_kingston, 2026-12-13, circuito generico de 16 qubits en malla
 2x4, 4096 shots), el layout tipo malla de `optimizacion/` ganó contra
 Qiskit `optimization_level=3` en los 4 controles, en dos jobs
 independientes (`dcffg1t97ukc738tqff0` y `dcffhnlorb1c738v5ec0`), con
 337-338 CZ contra 345-358. El layout camino perdió en los dos jobs
 anteriores: la forma del layout tiene que ser la forma del circuito.
+
+## Uso rápido: layout tipo malla
+
+```python
+from eqg.friccion_total import MeshLayoutSearch, mesh_circuit_edges
+
+search = MeshLayoutSearch(backend.properties(),
+                          backend.coupling_map.get_edges(),
+                          n_qubits=backend.num_qubits, hop_w=1.0)
+edges = mesh_circuit_edges(steps=2)  # aristas de tu circuito, con peso
+layout, costo = search.anneal(edges, layout_inicial, iterations=150000)
+```
+
+Para circuitos en camino, `eqg.friccion_total.select_layout_exhaustive`
+busca todos los caminos simples con poda por costo de fricción.
+
+Los módulos `eqg.security` y `eqg.privacy` son opcionales y no forman
+parte del flujo por defecto de `run`: se importan explícitamente si se
+quieren usar.

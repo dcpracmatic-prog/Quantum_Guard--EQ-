@@ -3,7 +3,7 @@ de las aristas DEL CIRCUITO, no la de un camino.
 
 Motivo medido en QPU (2026-12-13, ibm_kingston, jobs dcff54t97ukc738tq3ag
 y dcff747amn1s73asr30g): el layout camino de friccion v2 elige qubits
-buenos (costo 1.3058, CZ max 0.0067) pero el circuito ORIGEN 16Q es una
+buenos (costo 1.3058, CZ max 0.0067) pero el circuito de prueba de 16 qubits es una
 malla 2x4, no un camino; el transpilador paga ~70-100 CZ extra de ruteo
 (EQG 420-467 CZ vs Qiskit L3 345-369) y pierde en los 4 controles.
 
@@ -18,8 +18,9 @@ from .friction import qubit_cost_v2, _cz
 NN_EDGES = [(0,1),(1,2),(2,3),(4,5),(5,6),(6,7),(0,4),(1,5),(2,6),(3,7)]
 LONG_EDGES = [(0,7),(3,4),(1,6),(2,5)]
 
-def origen_circuit_edges(steps=2):
-    """Aristas logicas del circuito ORIGEN 16Q con peso = nro de RZZ."""
+def mesh_circuit_edges(steps=2):
+    """Aristas logicas de un circuito en malla 2x4 (16 qubits,
+    pares E/I por celda) con peso = numero de RZZ por arista."""
     edges = {}
     def add(u, v):
         key = (min(u, v), max(u, v))
@@ -51,7 +52,7 @@ class MeshLayoutSearch:
             self.adj[a].add(b); self.adj[b].add(a)
             e = _cz(props, a, b)
             self.cz[(a, b)] = e; self.cz[(b, a)] = e
-        # distancias y suma de error CZ del camino mas corto (BFS por origen,
+        # distancias y suma de error CZ del camino mas corto (BFS por fuente,
         # desempate por menor error acumulado)
         self.dist = [[10**9]*n_qubits for _ in range(n_qubits)]
         self.path_err = [[0.0]*n_qubits for _ in range(n_qubits)]

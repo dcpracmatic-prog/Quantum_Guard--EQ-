@@ -207,7 +207,7 @@ No es hardware y no es PASS.
 
 ## 14. QPU real y layout tipo malla (2026-12-13)
 
-Prueba ORIGEN-QPU 16Q (malla 2x4, 4 controles, 4096 shots) re-ejecutada
+Prueba QPU 16Q (circuito generico en malla 2x4, 4 variantes, 4096 shots) re-ejecutada
 en Kaggle con EQG, ibm_kingston, token del secreto IBM_TOKEN:
 
 - Job dcff54t97ukc738tq3ag, EQG camino L1 vs Qiskit L3: EQG pierde en
